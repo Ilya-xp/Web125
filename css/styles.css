@@ -1,0 +1,114 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f6f8fa;
+  margin: 0;
+  padding: 2rem;
+  color: #333;
+}
+
+#shopping-list {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin: 0 0 1rem;
+  color: #2c3e50;
+  flex-grow: 1;
+}
+
+button {
+  font-size: 0.9rem;
+  padding: 0.5rem 1rem;
+  margin-left: 0.5rem;
+  margin-top: 0.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn {
+  color: white;
+}
+
+.btn-primary {
+  background-color: #2c97de;
+}
+
+.btn-primary:hover {
+  background-color: #1976c9;
+}
+
+.btn-cancel {
+  background-color: #e74c3c;
+}
+
+.btn-cancel:hover {
+  background-color: #c0392b;
+}
+
+.add-item-form {
+  margin-top: 1rem;
+}
+
+.add-item-form input[type="text"] {
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+li {
+  padding: 0.6rem 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 6px;
+  background-color: #f0f0f0;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+li:hover {
+  background-color: #e0e0e0;
+}
+
+li.strikeout {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+li.priority {
+  background-color: #ffe0b2;
+  font-weight: bold;
+}
+
+.static-class {
+  border-left: 4px solid #bbb;
+}
